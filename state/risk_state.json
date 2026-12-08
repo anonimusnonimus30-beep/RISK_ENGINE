@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-04T21:31:10.549310+00:00",
-  "market_date": "2026-12-04",
-  "market_risk_score": 80,
+  "generated_at_utc": "2026-12-08T03:03:04.179682+00:00",
+  "market_date": "2026-12-07",
+  "market_risk_score": 70,
   "risk_level": "CRITICAL",
   "block_new_entries": true,
   "SPY": {
     "selected_config": "strict",
-    "risk_score": 63,
+    "risk_score": 56,
     "risk_level": "CRITICAL",
     "raw_risk_level": "WATCH",
     "max_exposure_factor": 0.2,
@@ -18,15 +18,14 @@
       "Precio bajo SMA50",
       "Precio bajo SMA20",
       "VIX superior a 20",
-      "VIX sube más de 15% en una sesión",
       "Volatilidad realizada elevada"
     ]
   },
   "QQQ": {
     "selected_config": "strict",
-    "risk_score": 80,
+    "risk_score": 70,
     "risk_level": "CRITICAL",
-    "raw_risk_level": "CRITICAL",
+    "raw_risk_level": "HIGH",
     "max_exposure_factor": 0.2,
     "cooldown_remaining": 0,
     "reasons": [
@@ -34,10 +33,8 @@
       "Precio bajo SMA100",
       "Precio bajo SMA50",
       "Precio bajo SMA20",
-      "Caída diaria superior a 2%",
-      "Drawdown trimestral superior a 10%",
+      "Drawdown trimestral superior a 15%",
       "VIX superior a 20",
-      "VIX sube más de 15% en una sesión",
       "Volatilidad realizada superior a 35%"
     ]
   }
