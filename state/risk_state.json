@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-09T00:10:31.415047+00:00",
-  "market_date": "2026-12-08",
+  "generated_at_utc": "2026-12-10T04:18:11.835181+00:00",
+  "market_date": "2026-12-09",
   "market_risk_score": 65,
   "risk_level": "CRITICAL",
   "block_new_entries": true,
   "SPY": {
     "selected_config": "strict",
     "risk_score": 51,
-    "risk_level": "CRITICAL",
+    "risk_level": "HIGH",
     "raw_risk_level": "WATCH",
-    "max_exposure_factor": 0.2,
-    "cooldown_remaining": 0,
+    "max_exposure_factor": 0.55,
+    "cooldown_remaining": 5,
     "reasons": [
       "Precio bajo SMA200",
       "Precio bajo SMA100",
