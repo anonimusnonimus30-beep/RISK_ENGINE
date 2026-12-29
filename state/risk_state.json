@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-28T23:25:58.842646+00:00",
-  "market_date": "2026-12-28",
+  "generated_at_utc": "2026-12-29T20:52:02.039840+00:00",
+  "market_date": "2026-12-29",
   "market_risk_score": 60,
-  "risk_level": "CRITICAL",
-  "block_new_entries": true,
+  "risk_level": "HIGH",
+  "block_new_entries": false,
   "SPY": {
     "selected_config": "strict",
     "risk_score": 20,
-    "risk_level": "HIGH",
+    "risk_level": "WATCH",
     "raw_risk_level": "NORMAL",
-    "max_exposure_factor": 0.55,
-    "cooldown_remaining": 0,
+    "max_exposure_factor": 0.85,
+    "cooldown_remaining": 5,
     "reasons": [
       "Precio bajo SMA100",
       "IWM débil frente a SPY",
@@ -21,10 +21,10 @@
   "QQQ": {
     "selected_config": "strict",
     "risk_score": 60,
-    "risk_level": "CRITICAL",
+    "risk_level": "HIGH",
     "raw_risk_level": "WATCH",
-    "max_exposure_factor": 0.2,
-    "cooldown_remaining": 0,
+    "max_exposure_factor": 0.55,
+    "cooldown_remaining": 5,
     "reasons": [
       "Precio bajo SMA200",
       "Precio bajo SMA100",
