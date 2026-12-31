@@ -1,21 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-30T23:41:23.294560+00:00",
-  "market_date": "2026-12-30",
+  "generated_at_utc": "2026-12-31T01:08:41.793699+00:00",
+  "market_date": "2026-12-29",
   "market_risk_score": 60,
   "risk_level": "HIGH",
   "block_new_entries": false,
   "SPY": {
     "selected_config": "strict",
-    "risk_score": 50,
+    "risk_score": 20,
     "risk_level": "WATCH",
-    "raw_risk_level": "WATCH",
+    "raw_risk_level": "NORMAL",
     "max_exposure_factor": 0.85,
-    "cooldown_remaining": 4,
+    "cooldown_remaining": 5,
     "reasons": [
-      "Precio bajo SMA200",
       "Precio bajo SMA100",
-      "Precio bajo SMA50",
       "IWM débil frente a SPY",
       "IWM/SPY bajo su media de 50 sesiones"
     ]
@@ -26,7 +24,7 @@
     "risk_level": "HIGH",
     "raw_risk_level": "WATCH",
     "max_exposure_factor": 0.55,
-    "cooldown_remaining": 4,
+    "cooldown_remaining": 5,
     "reasons": [
       "Precio bajo SMA200",
       "Precio bajo SMA100",
